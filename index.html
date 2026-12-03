@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABLA DE MULTIPLICAR</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Merriweather:wght@700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        .contenedor {
+            background: #6df06d;
+        }
+
+        .contenedor h1 {
+            text-align: center;
+            color: #000000;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .multiplicar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <main class=contenedor>
+        <h1>TABLA DE MULTIPLICAR - JOSE GERARDO NUÑEZ CHAVEZ</h1>
+        <div class=cards-multiplicar>
+            <div class=card-indiv-multiplicar>
+                <?php
+                    for ($i = 1; $i <= 12; $i++) {
+                        echo '<div class="tarjeta">';
+                            for ($j = 1; $j <= 10; $j++) {
+                                $resultado = $i * $j;
+                                echo "<div class='fila'>$i x $j = $resultado</div>";
+                            }
+                            echo '</div>';
+                    }
+                ?>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
